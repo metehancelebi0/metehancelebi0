@@ -1,15 +1,29 @@
-# Hi, I'm Metehan Çelebi
+<h1 align="center">Metehan Çelebi</h1>
+<p align="center"><strong>Computer Engineering Student</strong></p>
+<p align="center">Muğla Sıtkı Koçman University</p>
 
-I'm a Computer Engineering student at Muğla Sıtkı Koçman University. I enjoy programming, exploring new technologies and developing practical projects.
+## About Me
 
-### Technologies
+I'm a Computer Engineering student with an interest in technology and software development. I enjoy learning through hands-on projects, solving problems and improving my programming skills.
 
-Python · Java · C · HTML · CSS · JavaScript · Git
+## Languages
 
-### Currently Learning
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
-Data structures and algorithms, object-oriented programming, and software development fundamentals.
+## Interests
 
-### Connect with Me
+- Software Development
+- Data Structures & Algorithms
+- Cybersecurity
+- Artificial Intelligence
 
-[LinkedIn](https://www.linkedin.com/in/metehan-%C3%A7elebi-437684262/)
+I'm currently focusing on Python, object-oriented programming and computer science fundamentals while exploring cybersecurity and AI.
+
+## Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/metehan-%C3%A7elebi-437684262/)
+
+---
+
+<p align="center"><sub>Always learning, always improving.</sub></p>
